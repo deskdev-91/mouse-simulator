@@ -1,0 +1,6 @@
+# 构建中间件 / 自检产物
+_build/
+*.pdb
+*.obj
+*.tmp
+Thumbs.db
