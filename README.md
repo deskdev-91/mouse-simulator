@@ -104,4 +104,4 @@ source\app-mouse.ico   毛玻璃鼠标图标
 - 只支持 Windows（.NET Framework 4.x 自带即可），DPI 96 下布局最佳
 - 设置存在 `%APPDATA%\鼠标模拟器\settings.txt`，纯文本，删掉就回默认
 - 仅供自己省点手力，别拿去刷不该刷的东西
-- 仓库未附许可证，作者保留权利
+- 许可证：MIT（见 [LICENSE](LICENSE)），随便用，出事不担保
