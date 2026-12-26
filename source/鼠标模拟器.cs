@@ -15,9 +15,9 @@ using WinTimer = System.Windows.Forms.Timer;
 [assembly: System.Reflection.AssemblyTitle("鼠标模拟器")]
 [assembly: System.Reflection.AssemblyProduct("鼠标模拟器")]
 [assembly: System.Reflection.AssemblyDescription("自动连点鼠标的小工具")]
-[assembly: System.Reflection.AssemblyVersion("1.1.14.0")]
-[assembly: System.Reflection.AssemblyFileVersion("1.1.14.0")]
-[assembly: System.Reflection.AssemblyInformationalVersion("V1.1.14")]
+[assembly: System.Reflection.AssemblyVersion("1.4.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("1.4.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersion("V1.4.0")]
 
 namespace MouseSimulator
 {
@@ -25,8 +25,8 @@ namespace MouseSimulator
 
     internal static class AppInfo
     {
-        public const string Version = "1.1.14";
-        public const string Display = "V1.1.14";
+        public const string Version = "1.4.0";
+        public const string Display = "V1.4.0";
     }
     // ======================= 原生调用 =======================
 
