@@ -9525,7 +9525,7 @@ internal sealed class MiniForm : Form
         {
             Color start = _editMini ? _miniAccent : Theme.Accent1;
             Rectangle anchor = (_mini != null && !_mini.IsDisposed && _mini.Visible) ? _mini.Bounds : Bounds;
-            using (ColorPickerForm dlg = new ColorPickerForm(start))
+            using (SelfColorPickerForm dlg = new SelfColorPickerForm(start, false))
             {
                 if (TopMost) dlg.TopMost = true;
                 PlaceNear(dlg, anchor);
